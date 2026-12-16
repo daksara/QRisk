@@ -63,7 +63,7 @@ export default function Checker() {
     }
 
     requestAnimationFrame(() => {
-      if (matchMedia("(min-width: 900px)").matches) return; // desktop shows results beside the form
+      if (matchMedia("(min-width: 1024px)").matches) return; // desktop shows results beside the form
       out.current?.scrollIntoView({
         behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth",
         block: "start",
